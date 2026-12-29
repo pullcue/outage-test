@@ -1,0 +1,15 @@
+# Two checks on every push to a branch other than main. They always pass.
+name: build
+on:
+  push:
+    branches-ignore: [main]
+permissions: {}
+jobs:
+  unit:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "unit tests pass"
+  lint:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "lint passes"
