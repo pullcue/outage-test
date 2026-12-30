@@ -1,1 +1,2 @@
 Cache the search results
+Limit the size of the cache
